@@ -1,0 +1,9 @@
+com\ssm\plantsystem\pojo\AgriProduct.class
+com\ssm\plantsystem\controller\AgriProductController.class
+com\ssm\plantsystem\common\Result.class
+com\ssm\plantsystem\service\AgriProductService.class
+com\ssm\plantsystem\config\MybatisPlusConfig.class
+com\ssm\plantsystem\service\impl\AgriProductServiceImpl.class
+com\ssm\plantsystem\common\PageResult.class
+com\ssm\plantsystem\mapper\AgriProductMapper.class
+com\ssm\plantsystem\PlantSystemApplication.class
